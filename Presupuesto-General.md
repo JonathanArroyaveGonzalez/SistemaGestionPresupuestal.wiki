@@ -1,6 +1,7 @@
 Diagrama Entidad-Relación (Flujo Financiero)
 El siguiente diagrama muestra la arquitectura unificada de los módulos conectados hacia la bolsa central de presupuesto. (Nota: Por claridad visual, se han omitido los campos estándar de auditoría en este gráfico).
 
+```mermaid
 erDiagram
     %% ==========================================
     %% CORE Y MAESTROS
@@ -151,3 +152,4 @@ erDiagram
     presupuesto ||--o{ presupuesto_planeacion : "afecta (Nómina)"
     presupuesto ||--o{ ingresos_matricula : "afecta (Matrículas)"
     presupuesto ||--o{ proyecto_especial_catalogo : "afecta (Proyectos)"
+´´´
