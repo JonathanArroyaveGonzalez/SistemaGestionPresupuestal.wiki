@@ -1,5 +1,5 @@
 # Documentación Técnica — SAPFIAI
-
+[![Build, publish and deploy to MonsterASP.NET](https://github.com/JonathanArroyaveGonzalez/SistemaGestionPresupuestal/actions/workflows/cd.yml/badge.svg)](https://github.com/JonathanArroyaveGonzalez/SistemaGestionPresupuestal/actions/workflows/cd.yml)
 ## Stack
 
 - .NET 10 / ASP.NET Core 10
