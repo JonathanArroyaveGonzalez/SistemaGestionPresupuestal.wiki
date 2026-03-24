@@ -6,6 +6,12 @@ erDiagram
     %% ==========================================
     %% CORE Y MAESTROS
     %% ==========================================
+    estado_documento {
+        int id_estado PK
+        varchar nombre_estado UK
+        varchar descripcion
+    }
+
     vigencia {
         int id_vigencia PK
         int anio_vigencia
@@ -38,9 +44,10 @@ erDiagram
     presupuesto {
         int id_presupuesto PK
         varchar codigo_presupuestal UK "PUENTE DE ORO"
-        numeric apropiacion_inicial
-        numeric presupuesto_vigente
+        decimal apropiacion_inicial
+        decimal presupuesto_vigente
         int id_vigencia FK
+        int id_estado FK
     }
 
     tipo_centro_costo {
@@ -128,6 +135,7 @@ erDiagram
     unidad_ejecutora ||--o{ rubro_presupuestal : "ejecuta"
     rubro_presupuestal ||--o{ presupuesto : "asigna_a"
     vigencia ||--o{ presupuesto : "periodo_de"
+    estado_documento ||--o{ presupuesto : "regula_estado"
 
     %% Relaciones Maestros
     tipo_centro_costo ||--o{ centro_costo : "clasifica"
